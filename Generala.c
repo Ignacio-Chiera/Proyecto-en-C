@@ -72,7 +72,7 @@ int main () {
 
 int modoJuego (int formaJuego, int dados[], int turno, int jugadasUsadas[], int jugadasUsadasMulti[MULTIJUGADOR][CATEGORIAS], int tabla[], int puntosTotales, int tablaMulti[MULTIJUGADOR][CATEGORIAS], int puntosTotalesJ1, int puntosTotalesJ2) {
   
-  printf("'Generala 2024'\n");
+  printf("'Generala'\n");
 
   // Variables para calcular tiempo jugado.
   time_t inicio_juego, fin_juego;
